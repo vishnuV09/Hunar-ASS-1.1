@@ -38,6 +38,7 @@ Welcome to the **Password Policy Review & Enhancement Project**. This project re
 
 You can run the included Python script locally to test password samples against Shannon entropy and NIST guidelines:
 
+ http://localhost:5000 
 ### Prerequisites
 - Python 3.x installed on your local machine.
 
